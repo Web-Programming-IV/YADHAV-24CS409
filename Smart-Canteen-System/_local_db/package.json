@@ -1,0 +1,12 @@
+{
+  "name": "freshbite-local-mongodb",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Zero-config local MongoDB runner for FreshBite Smart Canteen lab demos",
+  "scripts": {
+    "start": "node start-mongo.js"
+  },
+  "dependencies": {
+    "mongodb-memory-server": "^10.1.4"
+  }
+}
